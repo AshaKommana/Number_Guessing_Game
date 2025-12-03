@@ -51,22 +51,28 @@ This project demonstrates core Java concepts like loops, conditionals, file hand
 
 ## 📁 Project Structure
 
-📦 NumberGuessingGame
-┣ 📜 Main.java → Console version
-┣ 📜 GuessingGameGUI.java → GUI version (Java Swing)
-┣ 📜 leaderboard.txt → Stores scores
-┗ 📜 README.md
+ NumberGuessingGame
+
+┣  Main.java → Console version
+
+┣  GuessingGameGUI.java → GUI version (Java Swing)
+
+┣  leaderboard.txt → Stores scores
+
+┗  README.md
 
 ---
 
 ## ▶️ How to Run
 
 ### **Run Console Version**
+
 1. Open project in IntelliJ  
 2. Open `Main.java`  
 3. Click **Run ▶️**
 
 ### **Run GUI Version**
+
 1. Open `GuessingGameGUI.java`  
 2. Click **Run ▶️**
 
